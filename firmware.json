@@ -1,7 +1,7 @@
 {
-  "version": 9,
-  "url": "https://raw.githubusercontent.com/valevvalex/ESP32dimmerAI/main/ESP32DimmerAI.ino.bin",
-  "sha256": "b78bb86b135d72f32ca95eb51da3e82c74152e8d2c9c691efc68c15d0cfbb2dd",
-  "size": 1193616,
-  "sig": "304402202ed49d51f16acb10c78feb39e5da803aaf3ac4b89966c45c327fdb443989bcb5022046a497ffa303e72d020d7e63dcbcc567fc7b3b475806d3dd0674d00bb2d5f18a"
+  "version": 7,
+  "url": "https://raw.githubusercontent.com/valevvalex/allOTA/main/Agrocontrol/AgroControlAI.ino.bin",
+  "sha256": "423e803ddb32d60a230c9df039f62969637692525f4fc22e5a7fb01c2a3a954f",
+  "size": 1367664,
+  "sig": "3045022100d402459de6c423b7bf085bcac3b5e847a264e0c2b07c07bed1a53fb376f8fd1102203435fd48932ae987b3d6b3538ef3bd97d3911caec46b8d7724bb210bd7c753ed"
 }
